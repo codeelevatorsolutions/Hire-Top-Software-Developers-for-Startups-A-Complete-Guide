@@ -244,6 +244,7 @@ https://codeelevatorsolutions.com/
 - [Code Elevator Solutions](https://codeelevatorsolutions.com/)
 - [Shopify Development Services](https://codeelevatorsolutions.com/shopify-development/)
 - [Hire Shopify Developers](https://codeelevatorsolutions.com/hire-shopify-developers/)
+- https://codeelevatorsolutions.com/blog/shopify-migration-guide-how-to-move-your-store-without-losing-seo/
 
 ## Suggested Topics
 

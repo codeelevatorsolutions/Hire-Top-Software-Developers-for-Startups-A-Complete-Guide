@@ -247,6 +247,7 @@ https://codeelevatorsolutions.com/
 - [Hire Shopify Developers](https://codeelevatorsolutions.com/hire-shopify-developers/)
 - https://codeelevatorsolutions.com/blog/shopify-migration-guide-how-to-move-your-store-without-losing-seo/
 - https://codeelevatorsolutions.com/blog/shopify-development-strategies-for-growing-ecommerce-brands/
+- https://codeelevatorsolutions.com/blog/shopify-custom-app-development-when-does-your-business-need-one/
 
 ## Suggested Topics
 
